@@ -1,0 +1,9 @@
+ Male
+0 Garfield
+1 Jim
+2 Max
+3 Tom
+ Female
+0 Garfield
+1 Simba
+2 Tabby

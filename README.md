@@ -16,6 +16,11 @@ pip install -r requirements.txt
 ```
 Customize the local settings in .env
 
+# Run
+```bash
+python app.py
+```
+
 # Testing
 ```bash
 python -m unittest tests/test_pets_json.py
